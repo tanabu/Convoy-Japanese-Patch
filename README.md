@@ -1,2 +1,2 @@
 # Convoy-Japanese-Patch
-Convoy 非公式日本語化パッチ v1.1.55.18 対応版
+【日本語化】Convoy 日本語化パッチ v1.0（ゲーム v1.1.55.18対応）
